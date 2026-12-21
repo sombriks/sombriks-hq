@@ -5,3 +5,5 @@ mixin recent-posts()
     each post in posts.slice(0, 5)
       li
         a(href=post.url)= post.fileSlug
+    li
+      a(href='/blog') More...
