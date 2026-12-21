@@ -15,6 +15,14 @@ useful repositories present on [my github](https://github.com/sombriks?tab=repos
 Therefore, i'll add here not only _finished_ solutions, but also my exploration
 projects.
 
+## [ABCDiário](https://sombriks.github.io/abcdiario/)
+
+Since i am uncle of 3, here goes the last game.
+
+Ir is a puzzle with portuguese words.
+
+It is also an experiment with reactive programming.
+
 ## [Joãozinho Attack](https://sombriks.github.io/joaozinhoattack/)
 
 The game i wrote to my nephew. I hope one day he fix this game.
