@@ -1684,5 +1684,14 @@
       "techniques",
       "opinions on how to develop javafx applications"
     ]
+  },
+  {
+    "label": "Reactivity timeline",
+    "link": "https://bsky.app/profile/sombriks.com.br/post/3n5jgzs2bi22s",
+    "tags": [
+      "reactivity",
+      "flow",
+      "state"
+    ]
   }
 ]
