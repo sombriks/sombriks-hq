@@ -1693,5 +1693,15 @@
       "flow",
       "state"
     ]
+  },
+  {
+    "label": "The best GH pages deploy workflow so far",
+    "link": "https://github.com/sombriks/abcdiario/blob/main/.github/workflows/deploy.yml",
+    "tags": [
+      "github",
+      "actions",
+      "deploy",
+      "workflow"
+    ]
   }
 ]
